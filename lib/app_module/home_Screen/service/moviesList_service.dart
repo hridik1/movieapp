@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 import 'package:http/http.dart' as http;
-import 'package:movie_app/app_module/components/app_urls.dart';
+import 'package:movie_app/components/app_urls.dart';
 import 'package:movie_app/app_module/home_Screen/model/movielist_model.dart';
 
 Future<MovieListModel> viewProductnew({required String orderId}) async {
